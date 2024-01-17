@@ -1,6 +1,3 @@
-Welcome to the hugegraph-common's wiki!
+**Welcome to the incubator-hugegraph-commons wiki!**
 
-Currently, it will redirect to here (move it later)
-
-- [HugeGraph-Wiki](https://github.com/apache/incubator-hugegraph-toolchain/wiki)
-- [How to release](https://github.com/apache/incubator-hugegraph-toolchain/wiki/HugeGraph-Release-V1.0)
+Just jump to the hugegraph-server's [wiki](https://github.com/apache/hugegraph/wiki) for most docs (others should be in [website](https://hugegraph.apache.org/docs)).
